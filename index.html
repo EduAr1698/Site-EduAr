@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduAr - Higienização Profissional | BH e Região</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-hero { background: linear-gradient(135deg, #0A2463 0%, #0d2d6f 50%, #0A2463 100%); }
+        .glass-nav { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); shadow: 0 4px 30px rgba(0, 0, 0, 0.1); }
+        .bg-dot-pattern { background-image: radial-gradient(#10B981 0.5px, transparent 0.5px); background-size: 20px 20px; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-white font-sans overflow-x-hidden">
+
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-4 px-6 lg:px-20 flex justify-between items-center text-white">
+        <a href="#" class="flex items-center gap-2 group">
+            <div class="w-10 h-10 bg-[#10B981] rounded-xl flex items-center justify-center font-bold text-xl shadow-lg">E</div>
+            <span class="text-2xl font-bold tracking-tight">Edu<span class="text-[#10B981]">Ar</span></span>
+        </a>
+        <div class="hidden md:flex gap-8 font-medium">
+            <a href="#servicos" class="hover:text-[#10B981] transition">Serviços</a>
+            <a href="#nossa-historia" class="hover:text-[#10B981] transition">Nossa História</a>
+            <a href="https://wa.me/5531996131514" class="hover:text-[#10B981] transition">Contato</a>
+        </div>
+        <a href="https://wa.me/5531996131514" class="bg-[#10B981] text-white px-6 py-2 rounded-full font-bold hover:scale-105 transition shadow-lg flex items-center gap-2">
+            <i class="fab fa-whatsapp"></i> Orçamento
+        </a>
+    </nav>
+
+    <section class="gradient-hero min-h-screen flex items-center justify-center relative overflow-hidden px-6 pt-20">
+        <div class="absolute inset-0 opacity-10 bg-dot-pattern"></div>
+        <div class="container mx-auto text-center relative z-10" data-aos="fade-up">
+            <span class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 border border-white/20 rounded-full text-white text-sm mb-6">
+                <i class="fas fa-sparkles text-[#10B981]"></i> Tradição de 3 Gerações
+            </span>
+            <h1 class="text-4xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                Ar puro e estofados<br> <span class="text-[#10B981]">renovados</span> com quem<br> entende de tradição.
+            </h1>
+            <p class="text-lg md:text-xl text-white/90 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Higienização profissional de ar-condicionado e limpeza técnica de estofados em BH, Lagoa Santa e Região Metropolitana.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/5531996131514" class="bg-[#10B981] text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-emerald-600 transition transform hover:scale-105 shadow-2xl">
+                    <i class="fab fa-whatsapp mr-2"></i> Solicitar Orçamento via WhatsApp
+                </a>
+            </div>
+        </div>
+        <i class="fas fa-snowflake absolute top-40 right-20 text-white/10 text-9xl animate-float"></i>
+    </section>
+
+    <section id="servicos" class="py-24 bg-white px-6">
+        <div class="container mx-auto max-w-7xl">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="bg-emerald-50 text-[#10B981] px-4 py-2 rounded-full text-sm font-bold uppercase tracking-wider">Nossos Serviços</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-[#0A2463] mt-4 mb-4">Soluções Profissionais para seu <span class="text-[#10B981]">Conforto</span></h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-blue-50 p-8 rounded-3xl border-b-8 border-blue-500 hover:shadow-2xl transition" data-aos="fade-right">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-wind text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#0A2463] mb-4">Higienização de Ar-Condicionado</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed text-lg">Sanitização 100% profunda que garante saúde e máxima performance do seu aparelho.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-[#10B981]"></i> Eliminação de fungos e bactérias</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-[#10B981]"></i> Maior eficiência energética</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-[#10B981]"></i> Ar puro e saudável</li>
+                    </ul>
+                    <a href="https://wa.me/5531996131514" class="text-[#0A2463] font-bold flex items-center gap-2 hover:translate-x-2 transition">Solicitar Orçamento <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="bg-emerald-50 p-8 rounded-3xl border-b-8 border-[#10B981] hover:shadow-2xl transition" data-aos="fade-left">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-couch text-[#10B981] text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#0A2463] mb-4">Limpeza Técnica de Estofados</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed text-lg">Limpeza profunda especializada para sofás, colchões e tecidos. Renove seu ambiente.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-[#10B981]"></i> Remoção profunda de manchas</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-[#10B981]"></i> Eliminação de ácaros e odores</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-[#10B981]"></i> Secagem rápida e segura</li>
+                    </ul>
+                    <a href="https://wa.me/5531996131514" class="text-[#0A2463] font-bold flex items-center gap-2 hover:translate-x-2 transition">Solicitar Orçamento <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nossa-historia" class="py-24 bg-slate-50 px-6 overflow-hidden">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <span class="bg-emerald-100 text-[#10B981] px-4 py-2 rounded-full text-sm font-bold">Nossa História</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-[#0A2463] mt-6 mb-8 leading-tight">EduAr: Uma história<br> de <span class="text-[#10B981]">família</span></h2>
+                    <div class="space-y-6 text-lg text-slate-700 leading-relaxed">
+                        <p>O que começou com nossos <strong>avós e pais</strong>, hoje é levado a sério por <strong>Eduardo Mendes Valgas</strong> e <strong>Luiz Fernando</strong>.</p>
+                        <p>Tradição que garante <strong>100% de limpeza e saúde</strong> para sua casa.</p>
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm mt-8">
+                            <p class="text-[#0A2463] font-bold mb-2">💚 Nosso Compromisso</p>
+                            <p class="text-sm">Cada trabalho é tratado com o mesmo carinho e dedicação que nossos avós tiveram. É a continuação de um legado de confiança.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+                    <div class="bg-white p-6 rounded-3xl shadow-lg text-center">
+                        <i class="fas fa-users text-[#10B981] text-3xl mb-3"></i>
+                        <p class="text-3xl font-extrabold text-[#0A2463]">3</p>
+                        <p class="text-xs uppercase font-bold text-slate-500">Gerações</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl shadow-lg text-center">
+                        <i class="fas fa-heart text-[#10B981] text-3xl mb-3"></i>
+                        <p class="text-3xl font-extrabold text-[#0A2463]">100%</p>
+                        <p class="text-xs uppercase font-bold text-slate-500">Satisfação</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl shadow-lg text-center">
+                        <i class="fas fa-clock text-[#10B981] text-3xl mb-3"></i>
+                        <p class="text-3xl font-extrabold text-[#0A2463]">15+</p>
+                        <p class="text-xs uppercase font-bold text-slate-500">Anos Exp.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl shadow-lg text-center">
+                        <i class="fas fa-check text-[#10B981] text-3xl mb-3"></i>
+                        <p class="text-3xl font-extrabold text-[#0A2463]">1000+</p>
+                        <p class="text-xs uppercase font-bold text-slate-500">Atendidos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#0A2463] text-white py-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto" data-aos="zoom-in">
+            <h2 class="text-3xl md:text-5xl font-bold mb-8 text-white">Pronto para transformar<br>seu ambiente?</h2>
+            <p class="text-white/70 mb-10 text-lg">Solicite agora seu orçamento gratuito e sem compromisso.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-8 mb-16 font-bold text-xl">
+                <a href="https://wa.me/5531996131514" class="hover:text-[#10B981] transition flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-2xl"></i> (31) 99613-1514
+                </a>
+                <a href="mailto:eduarhigienizacao@gmail.com" class="hover:text-[#10B981] transition flex items-center justify-center gap-2">
+                    <i class="far fa-envelope text-2xl"></i> eduarhigienizacao@gmail.com
+                </a>
+            </div>
+            <div class="pt-10 border-t border-white/10 opacity-50 text-sm">
+                &copy; 2025 EduAr - Belo Horizonte, Lagoa Santa e Região Metropolitana.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Lógica do Header (Efeito de Scroll)
+        window.onscroll = function() {
+            var navbar = document.getElementById("navbar");
+            if (window.scrollY > 50) {
+                navbar.classList.add("glass-nav", "text-slate-900", "shadow-lg");
+                navbar.classList.remove("text-white");
+            } else {
+                navbar.classList.remove("glass-nav", "text-slate-900", "shadow-lg");
+                navbar.classList.add("text-white");
+            }
+        };
+    </script>
+</body>
+</html>
